@@ -1,0 +1,5 @@
+Book Number,Booked by,Guest Name(s),Check-in,Check-out,Booked on,Status,Rooms,People,Adults,Children,Children's age(s),Price,Commission %,Commission Amount,Payment Status,Payment method (payment provider),Remarks,Booker country,Travel purpose,Device,Unit type,Duration (nights),Cancellation date,Address,Phone number
+1001,Anna Smith,Anna Smith,2026-12-24,2026-12-27,2026-11-10,OK,1,2,2,0,,360,15,54,Paid,Online,Early check-in requested around 13:00,GB,Leisure,Mobile,Deluxe Suite,3,,,+44000000000
+1002,Marko Petrovic,Marko Petrovic,2026-12-21,2026-12-24,2026-11-01,OK,1,3,2,1,4,420,15,63,Unpaid,Property,Need baby cot,RS,Leisure,Desktop,Deluxe Suite,3,,,+38100000000
+1003,Lukas Mueller,Lukas Mueller,2026-12-24,2026-12-28,2026-12-01,OK,1,2,2,0,,480,15,72,Paid,Online,Late arrival after 22:00,DE,Business,Desktop,Standard Apartment,4,,,+49000000000
+1004,Jelena Kovac,Jelena Kovac,2026-12-24,2026-12-26,2026-12-05,Cancelled,1,2,2,0,,200,15,30,Refunded,Online,,HR,Leisure,Mobile,Studio,2,2026-12-10,,+385919153922
